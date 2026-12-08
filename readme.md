@@ -156,6 +156,8 @@ DeAI is the review and editing you do after an AI tool gives you a draft. In an 
 - [impeccable](https://github.com/pbakaus/impeccable) - Design vocabulary and audit commands that steer coding agents off default AI aesthetics.
 - [slop-forensics](https://github.com/sam-paech/slop-forensics) - Finds the words and phrases a model overuses compared to human writing.
 - [antislop-sampler](https://github.com/sam-paech/antislop-sampler) - Backtracking sampler that suppresses slop phrases at generation time.
+- [humanpen-skill](https://github.com/humanpen/humanpen-skill) - Agent skill that rewrites whole DOCX and PPTX documents in place in the document's original language (35 languages including Arabic), keeping layout.
+
 
 ## Editorial and Community Standards
 
